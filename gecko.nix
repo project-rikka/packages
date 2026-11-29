@@ -1,7 +1,6 @@
 {
   lib,
   stdenv,
-  fetchurl,
   addDriverRunpath,
   autoPatchelfHook,
   patchelfUnstable,
@@ -18,6 +17,7 @@
   gdk-pixbuf,
   glib,
   gtk3,
+  harfbuzz,
   libdrm,
   libgbm,
   libglvnd,
@@ -38,25 +38,20 @@
   libxrandr,
   libxrender,
   libxscrnsaver,
+  onnxruntime,
   pango,
   pipewire,
   systemdLibs,
   vulkan-loader,
+  zlib,
+  id,
+  src,
 }:
 
-let
-  pin = lib.importJSON ./gecko.json;
-in
 stdenv.mkDerivation {
-  pname = "rikka-gecko";
-  inherit (pin) version;
-
-  src = fetchurl {
-    name = "rikka-gecko-${pin.version}-x86_64-linux.tar.zst";
-    inherit (pin) url hash;
-  };
-
-  sourceRoot = "rikka-gecko";
+  pname = "rikka-${id}";
+  version = "0";
+  inherit src;
 
   nativeBuildInputs = [
     autoPatchelfHook
@@ -76,6 +71,7 @@ stdenv.mkDerivation {
     gdk-pixbuf
     glib
     gtk3
+    harfbuzz
     libx11
     libxcb
     libxcomposite
@@ -86,8 +82,10 @@ stdenv.mkDerivation {
     libxi
     libxrandr
     libxrender
+    onnxruntime.protobuf
     pango
     stdenv.cc.cc.lib
+    zlib
   ];
 
   appendRunpaths = [
@@ -116,13 +114,12 @@ stdenv.mkDerivation {
 
   installPhase = ''
     runHook preInstall
-    mkdir -p "$out/lib/rikka-gecko"
-    cp -r . "$out/lib/rikka-gecko"
+    cp -r . "$out"
     runHook postInstall
   '';
 
   postFixup = ''
-    wrapGApp "$out/lib/rikka-gecko/rikka-gecko"
+    wrapGApp "$out/rikka-gecko"
   '';
 
   meta = {
