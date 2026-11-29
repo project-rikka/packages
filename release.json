@@ -1,12 +1,12 @@
 {
   "system": "x86_64-linux",
   "assets": {
-    "gecko-2a31cbd6817423bb": {
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/gecko-2a31cbd6817423bb.tar.zst",
-      "hash": "sha256-1vbwqRgeVvVjIrtEu1aI5Rx5wbpz5TqSvdWGsNz8vyU="
+    "gecko-98d8fcd28813f81d": {
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/gecko-98d8fcd28813f81d.tar.zst",
+      "hash": "sha256-KukdcUQ8qzPrB1n1iadb3tJJpWd1rRdsm9c9PjQQDag="
     },
     "grammars-fe333c0df0544f27": {
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/grammars-fe333c0df0544f27.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/grammars-fe333c0df0544f27.tar.zst",
       "hash": "sha256-xTW/9F6qkPigZ5DcNfUZSAIj96SNuoHVZ0okLxPajyA="
     }
   },
@@ -15,8 +15,8 @@
       "name": "ADE",
       "summary": "Talk to a language model about a project",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -25,15 +25,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-ade-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-ade-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-LQk0onCuNwFxLXrzloNRHU/PyT8a9/ENoTnspb91284="
     },
     "animate": {
       "name": "Animate",
       "summary": "Play motions on 3D characters against a timeline with camera work and music",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -42,15 +42,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-animate-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-animate-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-mYV8rIAwNFO+Z3hjuOR8q5sd5Q7x2jSYNMJYMzwMyq4="
     },
     "base": {
       "name": "Rikka desktop",
       "summary": "The compositor, shell, keyring, screen sharing and system services",
       "offer": "required",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [
         "rikka-lock"
       ],
@@ -70,33 +70,33 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-base-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-base-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-F4yz4TMWWtYPxZ9BkS6ipBM/gykQ9s8iL3/6PqlHMjg="
     },
     "browser": {
       "name": "Browser",
       "summary": "Browse the web",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
       "links": {
-        "lib/rikka-gecko": "gecko-2a31cbd6817423bb",
+        "lib/rikka-gecko": "gecko-98d8fcd28813f81d",
         "lib/rikka-mesa": "mesa",
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-browser-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-browser-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-HF1Jo99bM+zp1sdAqsQfb9ruaC/iHXYPDRhPKC+iffM="
     },
     "calculator": {
       "name": "Calculator",
       "summary": "Work out a number",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -105,15 +105,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-calculator-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-calculator-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-RGHB8Tpw/KkhYNrOY+vMUkqp5r4wsXhM1zxHtXue20w="
     },
     "cut": {
       "name": "Cut",
       "summary": "Edit videos on a timeline",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -122,33 +122,33 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-cut-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-cut-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-xL6mRR79wpsEMVxEiYaqVA32GltnxDxBE8bTdH5b7os="
     },
     "discord": {
       "name": "Discord",
       "summary": "Talk with friends and communities on Discord",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
       "links": {
-        "lib/rikka-gecko": "gecko-2a31cbd6817423bb",
+        "lib/rikka-gecko": "gecko-98d8fcd28813f81d",
         "lib/rikka-mesa": "mesa",
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-discord-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-discord-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-LYRvTLhJpIu6WvgsEISIUVcGxPndSOIUIEnx8MwA8N0="
     },
     "files": {
       "name": "Files",
       "summary": "Browse the files on this computer",
       "offer": "required",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": true,
       "templates": [
@@ -161,15 +161,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-files-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-files-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-bdVf8gZqveq4oi6B0kXi5DICjJsyx8p0UTuQLhREKek="
     },
     "launcher": {
       "name": "Rikka Launcher",
       "summary": "Play Minecraft with mods from Modrinth",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -179,33 +179,33 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-launcher-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-launcher-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-5t6iZOnw4e6NSH+D8H5MmLVkqEl1cCdKw72AkQYulT8="
     },
     "music": {
       "name": "Music",
       "summary": "Play your music library and streaming services in high resolution",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
       "links": {
-        "lib/rikka-gecko": "gecko-2a31cbd6817423bb",
+        "lib/rikka-gecko": "gecko-98d8fcd28813f81d",
         "lib/rikka-mesa": "mesa",
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-music-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-music-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-FZ2YOCLW+YWydxm328ncegNqJ0vcG/GFMTTQNXwEwZY="
     },
     "packages": {
       "name": "Packages",
       "summary": "Find, install and remove the software on this machine",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -214,15 +214,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-packages-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-packages-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-1Yrl7t2Q67h8YWSTEsvim/RAnbc7n3W6fV1qRt9gEts="
     },
     "paint": {
       "name": "Paint",
       "summary": "Open, look at and edit pictures",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -231,15 +231,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-paint-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-paint-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-b4ak/WKOjeWXC6BhduW31Ce1SaQs8igqAenIfDv+pU0="
     },
     "proton": {
       "name": "Proton",
       "summary": "Mail, Drive, Pass and Authenticator of a Proton account",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -248,15 +248,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-proton-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-proton-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-r7raJYRiHQvBwGlQKvImrLG8ncYeib392iZHyOZOp6g="
     },
     "remote": {
       "name": "Remote desktop server",
       "summary": "Serves this session to Rikka Remote Viewer over QUIC",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [
         "rikka-remote"
       ],
@@ -267,15 +267,15 @@
       "links": {
         "lib/rikka-mesa": "mesa"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-remote-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-remote-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-GU9qCRoJ7svyXU8KjqjkheLGBR9T+Dlis1Mwj2+rh/w="
     },
     "remote-viewer": {
       "name": "Remote Desktop",
       "summary": "View and control another Rikka desktop",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -284,15 +284,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-remote-viewer-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-remote-viewer-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-yBz0tie4s+HLN/oLTW7owDl9ysd868Q5/jAIfkC+Is0="
     },
     "replay": {
       "name": "Instant replay",
       "summary": "Keeps the last minutes of the screen in memory to save as a clip",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [
@@ -301,15 +301,15 @@
       "links": {
         "lib/rikka-mesa": "mesa"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-replay-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-replay-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-/6sVRWw94D5LnmY2yKJfSGSA9K4z8doeDzHmn3a4pfg="
     },
     "sdk": {
       "name": "Application SDK",
       "summary": "librikka with C and C++ headers and Go, C#, Java and Python bindings",
       "offer": "offered",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [
@@ -320,15 +320,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-sdk-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-sdk-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-UisOJVTLSvB/Fn+NbHmU06hfuMzU+6i+BRAqf9XNg14="
     },
     "settings": {
       "name": "Settings",
       "summary": "Change how this desktop looks and behaves",
       "offer": "required",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -337,15 +337,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-settings-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-settings-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-tqckMLbjvwY3gXjzRHXMVNAo+0xCroytG6IFhrsin0k="
     },
     "task-manager": {
       "name": "Task Manager",
       "summary": "Watch what is running and what it is costing",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -354,15 +354,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-task-manager-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-task-manager-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-rktpX8kh7VreEJQZqxkVm4VTJD6G4HqMkri10SXHEEc="
     },
     "terminal": {
       "name": "Terminal",
       "summary": "Run a shell",
       "offer": "required",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -371,15 +371,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-terminal-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-terminal-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-KNFwc0mKD2ostbVFkbS0dbj8fYQ6Pw9H8eu3POkq5iM="
     },
     "updates": {
       "name": "System Updates",
       "summary": "Follow and review changes applied to this system",
       "offer": "required",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -388,15 +388,15 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-updates-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-updates-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-bWnLo828De7BPuHieFW69lOTj7zCy67OMqDhuj2pCds="
     },
     "viewer": {
       "name": "Viewer",
       "summary": "Take a quick look at pictures, sound, film, models and text",
       "offer": "selected",
-      "version": "0.1.12",
-      "revision": "a1b2d2be54f7fc1cb341799810168ad05fc0d723",
+      "version": "0.1.13",
+      "revision": "0bd1331b0ee2506c3bdfc51f85c0cc2afd6fe7b5",
       "pam": [],
       "portal": false,
       "templates": [],
@@ -405,7 +405,7 @@
         "lib/rikka/grammars": "grammars-fe333c0df0544f27",
         "share/rikka/fonts": "icon-fonts"
       },
-      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.12/rikka-viewer-0.1.12-x86_64-linux.tar.zst",
+      "url": "https://github.com/project-rikka/rikka/releases/download/v0.1.13/rikka-viewer-0.1.13-x86_64-linux.tar.zst",
       "hash": "sha256-RDdFtYuN6GZCZGUbyOInnWgbUO/Pa94cF9k1xIuEgcI="
     }
   }
